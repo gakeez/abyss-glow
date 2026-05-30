@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "abyss-glow",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-04-24",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "abyss-glow"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "abyss-glow-memory",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "preview_database_id": "abyss-glow-memory-preview",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

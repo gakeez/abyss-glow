@@ -1,0 +1,38 @@
+{
+  "name": "abyss-glow",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:memory": "vitest run lib/memory-rules.test.ts lib/memory-facts.test.ts",
+    "test:adaptation": "vitest run lib/adaptation-rules.test.ts",
+    "test:transcript": "vitest run lib/transcript-assembly.test.ts",
+    "test:transcript-cleanup": "vitest run lib/transcript-cleanup.test.ts",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview --port 8787",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "lucide-react": "^1.14.0",
+    "next": "^15.0.0",
+    "next-auth": "^4.24.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^1.19.4",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.1.5",
+    "wrangler": "^4.85.0"
+  }
+}
