@@ -1,5 +1,7 @@
 # Abyss Glow
 
+[中文说明](README.zh-CN.md)
+
 Abyss Glow is a voice-first AI speaking companion for Chinese native speakers practicing English. The interface is intentionally small: a deep-sea jellyfish, live conversation text, and one voice button.
 
 The product is not a test-prep app, vocabulary trainer, or course catalog. It focuses on helping users speak in realistic work and life situations, then review what they said after the session.
@@ -106,4 +108,3 @@ This project is open source under `AGPL-3.0-only`.
 Commercial use is allowed under the terms of the AGPL-3.0 license. If you modify the software and provide it to users over a network, the AGPL requires you to make the corresponding source code available.
 
 The `Abyss Glow` name, brand identity, and visual assets are not a trademark or brand-use grant. Do not use them to imply endorsement or operate a confusingly similar commercial service.
-
